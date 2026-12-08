@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="263" height="26" viewBox="0 0 263 26" role="img" aria-label="Vectors: 36 M3 Shapes + 6 Sprites">
+  <rect x="0.5" y="0.5" width="262" height="25" rx="6" fill="#09090b" stroke="#27272a"/>
+  <path d="M70.4 1 H257 A5 5 0 0 1 262 6 V20 A5 5 0 0 1 257 25 H70.4 Z" fill="#7c3aed"/>
+  
+  <text x="35.2" y="16.5" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">Vectors</text>
+  <text x="166.8" y="16.5" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">36 M3 Shapes + 6 Sprites</text>
+</svg>
